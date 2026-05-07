@@ -1,0 +1,7 @@
+mkdir -p server_b/2 server_b/1 server_a server_c/1
+for f in $(seq 0 9); do touch server_c/"$f"_file; done
+for f in $(seq 10 14); do touch server_c/1/"$f"_file; done
+for f in $(seq 20 23); do touch server_b/2/"$f"_file; done
+for f in $(seq 10 19); do touch server_b/1/"$f"_file; done
+for f in $(seq 0 9); do touch server_b/"$f"_file; done
+for f in $(seq 0 7); do touch server_a/"$f"_file; done
